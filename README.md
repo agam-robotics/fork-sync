@@ -16,6 +16,16 @@ every six hours.
 Run by hand from the Actions tab: `only` limits the run to named repos,
 `dry_run` reports without writing.
 
+## Mirrors
+
+Repos that track an upstream but are not GitHub forks are listed in the
+`MIRRORS` secret, as space-separated `repo=owner/upstream:branch`. Each is
+fast-forwarded with a plain `git push`; a diverged one is reported and left
+alone. A secret, so private repo names stay out of this public repo's code and
+logs.
+
+Turn Actions off on a mirror, or every sync starts its upstream's CI.
+
 ## Setup
 
 `FORK_SYNC_TOKEN` — classic PAT, scopes `repo` and `workflow`. `workflow` is

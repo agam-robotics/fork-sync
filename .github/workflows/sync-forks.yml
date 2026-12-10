@@ -70,3 +70,12 @@ jobs:
           git add STATUS.md
           git commit -m "Record fork sync state"
           git push
+
+      - name: Sync mirrors
+        if: ${{ !cancelled() && !inputs.only }}
+        env:
+          GH_TOKEN: ${{ secrets.FORK_SYNC_TOKEN }}
+          ORG: ${{ github.repository_owner }}
+          MIRRORS: ${{ secrets.MIRRORS }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: ./scripts/sync-mirrors.sh
