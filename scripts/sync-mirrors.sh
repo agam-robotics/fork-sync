@@ -19,8 +19,12 @@ work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 err="$work/err"
 
-# gh hands GH_TOKEN to git, so the token never lands in a remote URL.
-git_auth() { git -c credential.helper= -c 'credential.helper=!gh auth git-credential' "$@"; }
+# gh hands GH_TOKEN to git, so the token never lands in a remote URL. The empty
+# extraheader drops the one actions/checkout stores, which would override it.
+git_auth() {
+    git -c http.https://github.com/.extraheader= \
+        -c credential.helper= -c 'credential.helper=!gh auth git-credential' "$@"
+}
 
 head_of() {
     local out
