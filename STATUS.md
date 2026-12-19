@@ -7,8 +7,8 @@ Written by `.github/workflows/sync-forks.yml`. Do not edit by hand.
 | `ExpressLRS` | `ExpressLRS/ExpressLRS` | `master` | `df291e7` |
 | `NuttX` | `PX4/NuttX` | `px4_firmware_nuttx-12.12.0+` | `e83b3e7` |
 | `PX4-Autopilot` | `PX4/PX4-Autopilot` | `main` | `5e6c9a6` |
-| `apache-nuttx` | `apache/nuttx` | `master` | `a227679` |
-| `ardupilot` | `ArduPilot/ardupilot` | `master` | `f6f7ff2` |
+| `apache-nuttx` | `apache/nuttx` | `master` | `cb51e9f` |
+| `ardupilot` | `ArduPilot/ardupilot` | `master` | `56da918` |
 | `betaflight` | `betaflight/betaflight` | `master` | `231b499` |
 | `config` | `betaflight/config` | `master` | `2f5d81a` |
 | `edgetx` | `EdgeTX/edgetx` | `main` | `bb370ce` |
