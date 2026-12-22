@@ -6,9 +6,9 @@ Written by `.github/workflows/sync-forks.yml`. Do not edit by hand.
 |---|---|---|---|
 | `ExpressLRS` | `ExpressLRS/ExpressLRS` | `master` | `df291e7` |
 | `NuttX` | `PX4/NuttX` | `px4_firmware_nuttx-12.12.0+` | `e83b3e7` |
-| `PX4-Autopilot` | `PX4/PX4-Autopilot` | `main` | `67c8703` |
-| `apache-nuttx` | `apache/nuttx` | `master` | `c44c739` |
-| `ardupilot` | `ArduPilot/ardupilot` | `master` | `8dbdae1` |
+| `PX4-Autopilot` | `PX4/PX4-Autopilot` | `main` | `df090be` |
+| `apache-nuttx` | `apache/nuttx` | `master` | `d0555dc` |
+| `ardupilot` | `ArduPilot/ardupilot` | `master` | `1f8b59a` |
 | `betaflight` | `betaflight/betaflight` | `master` | `a37037d` |
 | `config` | `betaflight/config` | `master` | `2f5d81a` |
 | `edgetx` | `EdgeTX/edgetx` | `main` | `68d4858` |
