@@ -4,13 +4,13 @@ Written by `.github/workflows/sync-forks.yml`. Do not edit by hand.
 
 | fork | upstream | branch | head |
 |---|---|---|---|
-| `ExpressLRS` | `ExpressLRS/ExpressLRS` | `master` | `df291e7` |
+| `ExpressLRS` | `ExpressLRS/ExpressLRS` | `master` | `ae3e588` |
 | `NuttX` | `PX4/NuttX` | `px4_firmware_nuttx-12.12.0+` | `6ef81bd` |
-| `PX4-Autopilot` | `PX4/PX4-Autopilot` | `main` | `241baa5` |
-| `apache-nuttx` | `apache/nuttx` | `master` | `f316937` |
-| `ardupilot` | `ArduPilot/ardupilot` | `master` | `6384114` |
-| `betaflight` | `betaflight/betaflight` | `master` | `9a1fb88` |
+| `PX4-Autopilot` | `PX4/PX4-Autopilot` | `main` | `2c94630` |
+| `apache-nuttx` | `apache/nuttx` | `master` | `36ac36c` |
+| `ardupilot` | `ArduPilot/ardupilot` | `master` | `d6fd1f1` |
+| `betaflight` | `betaflight/betaflight` | `master` | `b20a53c` |
 | `config` | `betaflight/config` | `master` | `805c5ed` |
 | `edgetx` | `EdgeTX/edgetx` | `main` | `68d4858` |
-| `inav` | `iNavFlight/inav` | `maintenance-10.x` | `2124527` |
+| `inav` | `iNavFlight/inav` | `maintenance-10.x` | `9af67f8` |
 | `usb-ids` | `Dronecode/usb-ids` | `main` | `601e243` |
