@@ -7,10 +7,10 @@ Written by `.github/workflows/sync-forks.yml`. Do not edit by hand.
 | `ExpressLRS` | `ExpressLRS/ExpressLRS` | `master` | `ae3e588` |
 | `NuttX` | `PX4/NuttX` | `px4_firmware_nuttx-12.12.0+` | `6ef81bd` |
 | `PX4-Autopilot` | `PX4/PX4-Autopilot` | `main` | `8fe762a` |
-| `apache-nuttx` | `apache/nuttx` | `master` | `5ef7a8a` |
-| `ardupilot` | `ArduPilot/ardupilot` | `master` | `d3f0019` |
-| `betaflight` | `betaflight/betaflight` | `master` | `56eab2f` |
+| `apache-nuttx` | `apache/nuttx` | `master` | `2369e21` |
+| `ardupilot` | `ArduPilot/ardupilot` | `master` | `1aa0c9c` |
+| `betaflight` | `betaflight/betaflight` | `master` | `165b25b` |
 | `config` | `betaflight/config` | `master` | `6e6a56b` |
 | `edgetx` | `EdgeTX/edgetx` | `main` | `55c0344` |
-| `inav` | `iNavFlight/inav` | `maintenance-10.x` | `9af67f8` |
+| `inav` | `iNavFlight/inav` | `maintenance-10.x` | `b4390be` |
 | `usb-ids` | `Dronecode/usb-ids` | `main` | `601e243` |
