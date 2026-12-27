@@ -8,7 +8,7 @@ Written by `.github/workflows/sync-forks.yml`. Do not edit by hand.
 | `NuttX` | `PX4/NuttX` | `px4_firmware_nuttx-12.12.0+` | `6ef81bd` |
 | `PX4-Autopilot` | `PX4/PX4-Autopilot` | `main` | `8fe762a` |
 | `apache-nuttx` | `apache/nuttx` | `master` | `7bc090f` |
-| `ardupilot` | `ArduPilot/ardupilot` | `master` | `1aa0c9c` |
+| `ardupilot` | `ArduPilot/ardupilot` | `master` | `15c5fe2` |
 | `betaflight` | `betaflight/betaflight` | `master` | `2e1a9a9` |
 | `config` | `betaflight/config` | `master` | `8f1b430` |
 | `edgetx` | `EdgeTX/edgetx` | `main` | `55c0344` |
